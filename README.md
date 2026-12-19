@@ -9,35 +9,35 @@
 ---
 
 ## 👨‍💻 About Me
-Results-driven **Business Intelligence Analyst** with **6+ years of experience** transforming complex enterprise data into actionable executive insights. Specialized in building end-to-end Power BI dashboards, advanced DAX calculations, Star Schema data modeling, and automated ETL pipelines across Pharmaceutical, Healthcare, and Commercial sectors.
+Business Intelligence Analyst with **6+ years of experience** turning business data into clear, decision-ready reports. I work with Power BI, DAX, Power Query, Star Schema data modeling and Advanced Excel across pharmaceutical, healthcare and energy sectors.
 
-* 📈 **Key Impact Highlights:**
-  * **ATCO Laboratories:** Developed interactive Commercial Performance & Primary Sales Dashboards in Power BI on a Star Schema model with advanced DAX measures (Time Intelligence, Dynamic Switching, TOPN). Replaced manual Excel pivot reporting with decision-ready dashboards while managing end-to-end sales reporting, SAP institutional data reconciliation, and field-force incentive calculations.
-  * **Bosch Pharmaceuticals:** Developed interactive **Field Force Performance Pulse, Inventory Management, and Daily Secondary Sales dashboards** in Power BI, providing management visibility into sales achievement, field-force performance, inventory health, distributor trends, and daily secondary sales. Streamlined daily sales reporting across **128+ distributors** through data validation, transformation, reconciliation, and Power BI reporting workflows.
-  * **Indus Hospital & Health Network:** Built centralized OPD KPI dashboards tracking **300K+ patient records**, reducing reporting time by **60%** and enabling faster management insights.
-  * **K-Electric:** Processed and transformed large-scale datasets using **Power Query and SAP export workflows** to support reporting, revenue analysis, and business insights.
+## 💼 Experience
+* **SFE Executive, Pharmaceutical Company (2026 - Present):** Power BI reporting on a Star Schema model, SAP sales data reconciliation, and monthly field-force incentive processing.
+* **SFE Officer, Pharmaceutical Company (2026):** Field-force and inventory reporting in Power BI, plus daily distributor data validation.
+* **Data Analyst, Healthcare Network (2024 - 2026):** Automated Power BI reporting on 300K+ patient records, cutting manual reporting time by 60%.
+* **Back-Office Executive, Energy Utility (2019 - 2024):** SAP data extraction, revenue leakage and defaulter analysis, and Power Query reporting workflows.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠 Technical Skills
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **BI & Visualization** | Power BI, Dynamic KPI Dashboards, Power BI Service, RLS |
-| **Data Analytics & DAX** | Advanced DAX (Time Intelligence, Calculated Columns, Measures), Star Schema Data Modeling |
-| **ETL & Data Processing** | Power Query, Data Transformation, Data Cleaning, Data Reconciliation |
+| **BI & Visualization** | Power BI, KPI Dashboards, Power BI Service, RLS |
+| **Data Analytics & DAX** | DAX (Time Intelligence, Measures, Calculated Columns), Star Schema Data Modeling |
+| **ETL & Data Processing** | Power Query, Data Cleaning, Data Reconciliation |
 | **Spreadsheets & Automation** | Advanced Excel (PivotTables, XLOOKUP, VBA Macros, Power Pivot) |
-| **Languages & Tools** | SAP, Oracle, Microsoft Office |
-| **Analytical Methods** | Variance Analysis, Root Cause Analysis, Trend Analysis, KPI Optimization |
+| **Systems** | SAP, Oracle, Microsoft Office |
+| **Analytical Methods** | Variance Analysis, Root Cause Analysis, Trend Analysis |
 
 ---
 
-## 🚀 Key Portfolio Projects
+## 🚀 Portfolio Projects **Note:** All projects below are personal portfolio work. They use dummy, anonymized data. Company names, products, teams and figures are fictional and do not represent any real organization.
 
 ### 📊 1. Commercial Performance & Sales Insights Dashboard
 * **Domain:** Pharmaceutical / Commercial Analytics
-* **Features:** Dynamic period selection, revenue tracking, field force sales performance, and discount variance analysis.
-* **Tech Stack:** Power BI, Advanced DAX, Star Schema, Power Query.
+* **Features:** Dynamic period selection, revenue tracking, team performance, and variance analysis.
+* **Tech Stack:** Power BI, DAX, Star Schema, Power Query.
 
 <p align="center">
   <img src="Dashboard Overview Image.png" width="100%" alt="Commercial Performance Overview"/>
@@ -56,19 +56,19 @@ Results-driven **Business Intelligence Analyst** with **6+ years of experience**
   </p>
 </details>
 
-### 💼 2. Field Force Performance Pulse & Sales Analytics Dashboard
-* **Domain:** Commercial & Pharmaceutical Sales Force Effectiveness (SFE)
-* **Features:** Sales achievement vs targets, discounts & returns tracking, territory coverage & reach (Top 10/50 customers), and daily sales trend analysis.
-* **Tech Stack:** Power BI, Advanced DAX, Power Query, Star Schema Data Modeling.
+### 💼 2. Field Force Performance & Sales Analytics Dashboard
+* **Domain:** Sales Force Effectiveness (SFE)
+* **Features:** Achievement vs targets, discounts and returns tracking, territory coverage, and daily sales trends.
+* **Tech Stack:** Power BI, DAX, Power Query, Star Schema.
 
 <p align="center">
-  <img src="Field force Pulse.jpeg" width="100%" alt="Field Force Performance Pulse Dashboard"/>
+  <img src="Field force Pulse.jpeg" width="100%" alt="Field Force Performance Dashboard"/>
 </p>
 
 ### 📦 3. Inventory & Stock Health Analytics Dashboard
 * **Domain:** Supply Chain & Inventory Analytics
-* **Features:** Days of Inventory (DOI) indicators, Stock Health metrics, Distributor-wise Excess/Short analysis, and Group-wise Sales Contribution.
-* **Tech Stack:** Power BI, Advanced DAX, Power Query, Star Schema Data Modeling.
+* **Features:** Days of Inventory (DOI), stock health metrics, distributor-wise excess/short analysis, and group-wise sales contribution.
+* **Tech Stack:** Power BI, DAX, Power Query, Star Schema.
 
 <p align="center">
   <img src="Inventory DB.png" width="100%" alt="Inventory Analytics Dashboard"/>
@@ -76,9 +76,8 @@ Results-driven **Business Intelligence Analyst** with **6+ years of experience**
 
 ### 🏥 4. Centralized OPD KPI & Healthcare Analytics Dashboard
 * **Domain:** Healthcare Analytics
-* **Features:** Patient arrival monitoring, appointment booking rate, HMIS capacity utilization, and specialty-wise no-show analysis.
-* **Impact:** Consolidated 300,000+ patient records into an executive view, cutting manual reporting effort by 60%.
-* **Tech Stack:** Power BI, Advanced DAX, Power Query, Star Schema Data Modeling.
+* **Features:** Patient arrival monitoring, appointment booking rate, capacity utilization, and specialty-wise no-show analysis.
+* **Tech Stack:** Power BI, DAX, Power Query, Star Schema.
 
 <p align="center">
   <img src="Indus Dashboard.jpg" width="100%" alt="OPD Services Performance Dashboard"/>
@@ -95,4 +94,4 @@ Results-driven **Business Intelligence Analyst** with **6+ years of experience**
 ## 📬 Connect With Me
 * 💼 **LinkedIn:** [Hamid Jawaid](https://www.linkedin.com/in/hamid-jawaid-6a8b4617b)
 * 📧 **Email:** [hamid.jawed553@gmail.com](mailto:hamid.jawed553@gmail.com)
-* 🌐 **Portfolio:** Open for BI Analyst, Data Analyst, & Power BI Developer roles.
+* 🌐 **Open to:** BI Analyst, Data Analyst and Power BI Developer roles.
