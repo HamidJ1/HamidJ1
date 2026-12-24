@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 Business Intelligence Analyst with **6+ years of experience** turning business data into clear, decision-ready reports. I work with Power BI, DAX, Power Query, Star Schema data modeling and Advanced Excel across pharmaceutical, healthcare and energy sectors.
-
+**SQL:** PostgreSQL queries on a 5M-row dummy sales dataset. [View queries](#sql-analysis)
 ## 💼 Experience
 * **SFE Executive, Pharmaceutical Company (2026 - Present):** Power BI reporting on a Star Schema model, SAP sales data reconciliation, and monthly field-force incentive processing.
 * **SFE Officer, Pharmaceutical Company (2026):** Field-force and inventory reporting in Power BI, plus daily distributor data validation.
@@ -83,6 +83,14 @@ Business Intelligence Analyst with **6+ years of experience** turning business d
   <img src="Indus Dashboard.jpg" width="100%" alt="OPD Services Performance Dashboard"/>
 </p>
 
+---
+
+## SQL Analysis
+*PostgreSQL, dummy data*
+
+- [Teams above 15M sales, August 2026](https://github.com/HamidJ1/HamidJ1/blob/main/01_August_teams_above_15m.sql)
+- [Months above 500M sales, FY2026-27](https://github.com/HamidJ1/HamidJ1/blob/main/02_Months_above_500m_fy2026_27.sql)
+  
 ---
 
 ## 🎓 Education & Certifications
