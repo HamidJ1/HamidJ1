@@ -84,12 +84,6 @@ Business Intelligence Analyst with **6+ years of experience** turning business d
 </p>
 
 ---
-
-## SQL Analysis
-*PostgreSQL, dummy data*
-
-- [Teams above 15M sales, August 2026](https://github.com/HamidJ1/HamidJ1/blob/main/01_August_teams_above_15m.sql)
-- [Months above 500M sales, FY2026-27](https://github.com/HamidJ1/HamidJ1/blob/main/02_Months_above_500m_fy2026_27.sql)
   
 ---
 
